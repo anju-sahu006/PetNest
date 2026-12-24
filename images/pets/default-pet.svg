@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="PetNest Pet Placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE6EE"/>
+      <stop offset="50%" stop-color="#EDE6FF"/>
+      <stop offset="100%" stop-color="#DDF7EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bg)"/>
+  <g fill="#FFFFFF" fill-opacity="0.72">
+    <ellipse cx="150" cy="148" rx="24" ry="30" transform="rotate(-14 150 148)"/>
+    <ellipse cx="200" cy="128" rx="24" ry="30"/>
+    <ellipse cx="250" cy="148" rx="24" ry="30" transform="rotate(14 250 148)"/>
+    <ellipse cx="272" cy="196" rx="20" ry="26" transform="rotate(28 272 196)"/>
+    <ellipse cx="128" cy="196" rx="20" ry="26" transform="rotate(-28 128 196)"/>
+    <path d="M200 178c-46 0-76 34-76 74 0 32 24 54 52 54 11 0 18-5 24-5s13 5 24 5c28 0 52-22 52-54 0-40-30-74-76-74z"/>
+  </g>
+  <text x="200" y="346" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="22" font-weight="700" fill="#5A4B7C">PetNest Friend</text>
+</svg>

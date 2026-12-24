@@ -1,0 +1,159 @@
+/* ==========================================================================
+   PetNest Admin Studio — Sidebar Dashboard Layout
+   ========================================================================== */
+
+.pn-admin-body {
+    background: #f9f6ff;
+    background-image:
+        radial-gradient(circle at 12% 10%, rgba(255, 227, 235, 0.45) 0, transparent 30%),
+        radial-gradient(circle at 90% 90%, rgba(220, 247, 236, 0.5) 0, transparent 30%);
+    min-height: 100vh;
+}
+
+.pn-admin-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+.pn-admin-sidebar {
+    width: 268px;
+    flex-shrink: 0;
+    background: #ffffff;
+    border-right: 1px solid var(--pn-border);
+    padding: 1.35rem 1rem;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    box-shadow: 6px 0 28px rgba(90, 70, 128, 0.05);
+    z-index: 1040;
+}
+
+.pn-admin-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.35rem 0.5rem 1.35rem;
+    border-bottom: 1px dashed var(--pn-border);
+    margin-bottom: 1.15rem;
+}
+
+.pn-admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    flex: 1;
+}
+
+.pn-admin-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.72rem 0.95rem;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.94rem;
+    color: var(--pn-muted);
+    transition: all 0.2s ease;
+}
+
+.pn-admin-link i {
+    font-size: 1.15rem;
+    width: 22px;
+    text-align: center;
+}
+
+.pn-admin-link:hover {
+    background: var(--pn-pink-soft);
+    color: var(--pn-ink);
+    transform: translateX(3px);
+}
+
+.pn-admin-link.active {
+    background: linear-gradient(135deg, #ff8fab, #9b82dc);
+    color: #fff;
+    box-shadow: 0 8px 18px rgba(155, 130, 220, 0.32);
+}
+
+.pn-admin-sidebar-footer {
+    border-top: 1px dashed var(--pn-border);
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+.pn-admin-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.pn-admin-topbar {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    padding: 1rem 1.65rem;
+    border-bottom: 1px solid var(--pn-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.pn-admin-content {
+    padding: 1.65rem;
+    flex: 1;
+}
+
+.pn-admin-footer {
+    padding: 1rem 1.65rem;
+    border-top: 1px solid var(--pn-border);
+    background: rgba(255, 255, 255, 0.65);
+    text-align: center;
+}
+
+.pn-admin-thumb {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    object-fit: cover;
+    border: 2px solid #fff;
+    box-shadow: 0 4px 10px rgba(90, 70, 128, 0.12);
+}
+
+.pn-sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(56, 46, 77, 0.36);
+    z-index: 1035;
+    display: none;
+}
+
+.pn-sidebar-backdrop.show {
+    display: block;
+}
+
+@media (max-width: 991.98px) {
+    .pn-admin-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        transform: translateX(-100%);
+        transition: transform 0.25s ease;
+    }
+
+    .pn-admin-sidebar.open {
+        transform: translateX(0);
+    }
+
+    .pn-admin-topbar,
+    .pn-admin-content {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
